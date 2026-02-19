@@ -389,4 +389,97 @@ theme-toggle {
             font-size: 1.3rem;
         }
 
+        /* Practice Section */
+.practice {
+padding: 100px 0;
+background-color: var(--card-bg);
+}
+
+.practice-container {
+display: flex;
+align-items: center;
+gap: 50px;
+}
+
+.practice-text {
+flex: 1;
+}
+
+.practice-text h2 {
+font-size: 2.5rem;
+margin-bottom: 20px;
+}
+
+.practice-text p {
+color: var(--secondary);
+margin-bottom: 30px;
+}
+
+.practice-editor {
+flex: 1;
+}
+
+.code-output {
+background-color: var(--code-bg);
+border-radius: var(--radius);
+padding: 20px;
+margin-top: 20px;
+font-family: 'Courier New', monospace;
+color: #c9d1d9;
+min-height: 150px;
+}
+
+.code-controls {
+display: flex;
+justify-content: space-between;
+margin-top: 20px;
+}
+
+/* Footer */
+footer {
+background-color: var(--dark);
+color: white;
+padding: 70px 0 30px;
+}
+
+.footer-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 40px;
+margin-bottom: 50px;
+}
+
+.footer-col h3 {
+font-size: 1.3rem;
+margin-bottom: 25px;
+color: white;
+}
+
+.footer-col ul {
+list-style: none;
+}
+
+.footer-col ul li {
+margin-bottom: 15px;
+}
+
+.footer-col ul li a {
+color: #b0b7c3;
+transition: var(--transition);
+}
+
+.footer-col ul li a:hover {
+color: white;
+padding-left: 5px;
+}
+
+.copyright {
+text-align: center;
+padding-top: 30px;
+border-top: 1px solid rgba(255, 255, 255, 0.1);
+color: #b0b7c3;
+font-size: 0.9rem;
+}
+
+
 

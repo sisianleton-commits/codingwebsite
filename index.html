@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+    
+<!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-code"></i>
+                KidzTechCoding
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#languages">Languages</a></li>
+                <li><a href="#practice">Practice</a></li>
+                <li><a href="#community">Community</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Learn to Code with <span>Interactive</span> Lessons</h1>
+                <p>Master programming languages through hands-on coding exercises, real-world projects, and a supportive developer community. Start your coding journey today!</p>
+                <div class="hero-btns">
+                    <a href="#" class="btn">Start Learning Free</a>
+                    <a href="#" class="btn btn-outline">View Courses</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="code-editor">
+                    <div class="editor-header">
+                        <div class="editor-dots">
+                            <div class="editor-dot dot-red"></div>
+                            <div class="editor-dot dot-yellow"></div>
+<div class="editor-dot dot-green"></div>
+                        </div>
+                        <div class="editor-title">example.js</div>
+                    </div>
+                    <div class="editor-content">
+                        <div class="code-line"><span class="line-number">1</span><span class="code-keyword">function</span> <span class="code-function">calculateSum</span>(n) {</div>
+                        <div class="code-line"><span class="line-number">2</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">let</span> sum = <span class="code-number">0</span>;</div>
+                        <div class="code-line"><span class="line-number">3</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">for</span> (<span class="code-keyword">let</span> i = <span class="code-number">1</span>; i <= n; i++) {</div>
+                            <div class="code-line"><span class="line-number">4</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sum += i;</div>
+                        <div class="code-line"><span class="line-number">5</span>&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+                        <div class="code-line"><span class="line-number">6</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">return</span> sum;</div>
+                        <div class="code-line"><span class="line-number">7</span>}</div>
+                        <div class="code-line"><span class="line-number">8</span></div>
+                        <div class="code-line"><span class="line-number">9</span><span class="code-comment">// Calculate sum of first 10 numbers</span></div>
+                        <div class="code-line"><span class="line-number">10</span><span class="code-keyword">let</span> result = <span class="code-function">calculateSum</span>(<span class="code-number">10</span>);</div>
+                        <div class="code-line"><span class="line-number">11</span>console.<span class="code-function">log</span>(<span class="code-string">"Result: "</span> + result);</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+<!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Why <span>KidzTechCoding</span>?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Interactive Coding</h3>
+                    <p>Write and run code directly in your browser with our built-in IDE. No setup required, just start coding instantly.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Structured Learning</h3>
+                    <p>Follow curated learning paths designed by industry experts to master programming concepts step by step.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Languages Section -->
+    <section class="languages" id="languages">
+        <div class="container">
+            <h2 class="section-title">Popular <span>Languages</span></h2>
+            <div class="languages-grid">
+                <div class="language-card">
+                    <div class="language-icon">
+                        <i class="fab fa-js-square" style="color: #f7df1e;"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="language-card">
+                    <div class="language-icon">
+                        <i class="fab fa-java" style="color: #007396;"></i>
+                    </div>
+                    <h3>Java</h3>
+                </div>
+                <div class="language-card">
+                    <div class="language-icon">
+                        <i class="fas fa-code" style="color: #e34c26;"></i>
+                    </div>
+                    <h3>HTML/CSS</h3>
+                </div>
+                
+<div class="language-card">
+                    <div class="language-icon">
+                        <i class="fab fa-react" style="color: #61dafb;"></i>
+                    </div>
+                    <h3>React</h3>
+                </div>
+                <div class="language-card">
+                    <div class="language-icon">
+                        <i class="fas fa-database" style="color: #336791;"></i>
+                    </div>
+                    <h3>SQL</h3>
+                </div>
+                </div>
+                </div>
+    </section>
+    
+<!-- Practice Section -->
+<section class="practice" id="practice">
+<div class="container practice-container">
+<div class="practice-text">
+<h2>Practice Coding Right Here</h2>
+<p>Try our interactive code editor. Modify the code below and see the output instantly. This is just a preview of our full coding environment.</p>
+<p>Start with simple exercises and gradually tackle more complex challenges as you improve your skills.</p>
+<a href="#" class="btn">Explore All Exercises</a>
+</div>
+<div class="practice-editor">
+<div class="code-editor">
+<div class="editor-header">
+<div class="editor-dots">
+<div class="editor-dot dot-red"></div>
+<div class="editor-dot dot-yellow"></div>
+<div class="editor-dot dot-green"></div>
+</div>
+<div class="editor-title">practice.js</div>
+</div>
+<div class="editor-content" id="editableCode" contenteditable="true">
+<div class="code-line"><span class="line-number">1</span><span class="code-comment">// Function to check if a number is prime</span></div>
+<div class="code-line"><span class="line-number">2</span><span class="code-keyword">function</span> <span class="code-function">isPrime</span>(num) {</div>
+<div class="code-line"><span class="line-number">3</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">if</span> (num <= <span class="code-number">1</span>) <span class="code-keyword">return</span> <span class="code-keyword">false</span>;</div>
+<div class="code-line"><span class="line-number">4</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">for</span> (<span class="code-keyword">let</span> i = <span class="code-number">2</span>; i <= Math.<span class="code-function">sqrt</span>(num); i++) {</div>
+<div class="code-line"><span class="line-number">5</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">if</span> (num % i === <span class="code-number">0</span>) {</div>
+<div class="code-line"><span class="line-number">6</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">return</span> <span class="code-keyword">false</span>;</div>
+<div class="code-line"><span class="line-number">7</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+<div class="code-line"><span class="line-number">8</span>&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+<div class="code-line"><span class="line-number">9</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">return</span> <span class="code-keyword">true</span>;</div>
+<div class="code-line"><span class="line-number">10</span>}</div>
+<div class="code-line"><span class="line-number">11</span></div>
+<div class="code-line"><span class="line-number">12</span><span class="code-comment">// Test the function</span></div>
+<div class="code-line"><span class="line-number">13</span>console.<span class="code-function">log</span>(<span class="code-string">"Is 7 prime? "</span> + <span class="code-function">isPrime</span>(<span class="code-number">7</span>));</div>
+<div class="code-line"><span class="line-number">14</span>console.<span class="code-function">log</span>(<span class="code-string">"Is 10 prime? "</span> + <span class="code-function">isPrime</span>(<span class="code-number">10</span>));</div>
+<div class="code-line"><span class="line-number">15</span>console.<span class="code-function">log</span>(<span class="code-string">"Is 23 prime? "</span> + <span class="code-function">isPrime</span>(<span class="code-number">23</span>));</div>
+</div>
+</div>
+
+<div class="code-output" id="codeOutput">
+<strong>Output:</strong><br>
+Is 7 prime? true<br>
+Is 10 prime? false<br>
+Is 23 prime? true
+</div>
+
+<div class="code-controls">
+<button class="btn" id="runCodeBtn">
+<i class="fas fa-play"></i> Run Code
+</button>
+<button class="btn btn-outline" id="resetCodeBtn">
+<i class="fas fa-redo"></i> Reset Code
+</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- footer -->
+<footer id="contact">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-col">
+<h3>KidzTechCoding</h3>
+<p>Learn to code interactively with our hands-on platform. Build projects, earn certificates, and advance your career.</p>
+<div style="margin-top: 20px;">
+<a href="#" class="btn">Join Free Today</a>
+</div>
+</div>
+<div class="footer-col">
+<h3>Quick Links</h3>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#languages">Languages</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#community">Community</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Languages</h3>
+<ul>
+<li><a href="#">JavaScript</a></li>
+<li><a href="#">Python</a></li>
+<li><a href="#">Java</a></li>
+<li><a href="#">HTML/CSS</a></li>
+<li><a href="#">React</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Contact Us</h3>
+<ul>
+<li><i class="fas fa-envelope"></i> hello@KidzTechCoding.com</li>
+<li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+<li><i class="fas fa-map-marker-alt"></i> San Francisco, CA</li>
+</ul>
+<div style="margin-top: 20px; display: flex; gap: 15px;">
+<a href="#"><i class="fab fa-twitter" style="color: #1DA1F2; font-size: 1.2rem;"></i></a>
+<a href="#"><i class="fab fa-github" style="color: white; font-size: 1.2rem;"></i></a>
+<a href="#"><i class="fab fa-discord" style="color: #5865F2; font-size: 1.2rem;"></i></a>
+<a href="#"><i class="fab fa-youtube" style="color: #FF0000; font-size: 1.2rem;"></i></a>
+</div>
+</div>
+</div>
+
+<div class="copyright">
+&copy; 2026 KidzTechCoding. All rights reserved. Designed for educational purposes.
+</div>
+</div>
+</footer>
+</body>
+</html>
